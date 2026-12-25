@@ -1,4 +1,4 @@
-<a href="https://viett06.github.io"><img src="https://viett06.github.io/assets/profile-banner-v2.jpg" alt="Lê Văn Việt, AI Engineer in Hanoi"></a>
+<a href="https://viett06.github.io"><img src="https://viett06.github.io/assets/profile-banner-v2.jpg" alt="I'm Lê Văn Việt, AI Engineer in Hanoi"></a>
 
 I build LLM and RAG systems that run in production, and classical machine learning models from the maths up. My degree is in financial technology, so a lot of that work is on money and risk.
 
